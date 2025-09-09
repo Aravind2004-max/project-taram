@@ -1,0 +1,560 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+.logo{
+    position: relative;
+    left: 4%;
+    width: 100%;
+    max-width: 100%;
+    height: 250px;
+}
+.navbar{
+    display: flex;
+    background-color: black;
+    color: whitesmoke;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+.navbar button{
+    font-weight: bolder;
+    padding: 7px;
+    background-color: transparent;
+    color: whitesmoke;
+    border: none;
+    font-style: inherit;
+    font-size: larger;
+}
+.navbar button:hover{
+    color: darkred;
+}
+.left1{
+    
+    width: fit-content;
+    margin-left: 70px;
+    margin-top: 25px;
+}
+.left1 p{
+    width: 475px;
+    line-height: 1.7;
+    font-style: inherit;
+    font-weight: 500;
+    font-size: larger;
+}
+.ani{
+    margin-left: 70px;
+    margin-top: 25px;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+.scroll{
+    width: 100%;
+    display: inline-block;
+    animation-name: logos;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.scroll img{
+    cursor: pointer;
+    height: 155px;
+    padding: 35px 0;
+    margin: 0 40px;
+}
+@keyframes logos{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+.cus{
+    margin-left: 70px;
+    margin-top: 25px;
+    font-weight: bolder;
+    font-size: x-large;
+    margin-top: 20px;
+}
+.ani:hover .scroll{
+    animation-play-state: paused;
+}
+.ani::before{
+    content: "";
+    top: 0;
+    left: 0;
+
+    height: 100%;
+    width: 200px;
+    background:linear-gradient(to left,transparent,white);
+    position: absolute;
+    z-index: 2;
+    border-radius: 10px;
+}
+.ani::after{
+    content: "";
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 200px;
+    background:linear-gradient(to right,transparent,white);
+    position: absolute;
+    z-index: 2;
+    border-radius: 10pxx;
+}
+.right{
+    position: relative;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+}
+
+.right ul{
+    position: absolute;
+    bottom: 50%;
+    padding: 30px;
+    line-height: 2;
+}
+.rightHead{
+    position: absolute;
+    left: 50%;
+    bottom: 47.5%;
+}
+.right li{
+    padding: 5px;
+    font-weight: 500;
+    font-size: larger;
+    padding-top: 5px;
+    height: 100%;
+}
+.bottom{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: red;
+    padding: 10px;
+}
+.bootom p{
+    font-weight: bolder;
+    font-size: xx-large;
+}
+.head{
+    display: flex;
+    padding: 10px;
+}
+.head p{
+    padding: 10px;
+    font-size: larger;
+    line-height: 1.8;
+}
+.proBody{
+    display: flex;
+    justify-content: center;
+}
+.components{
+     display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    row-gap: 20px;
+}
+.items{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    height: 100%;
+    padding: 20px;
+}
+.items img{
+    width: 250px;
+    height: 200px;
+    padding: 10px;
+    cursor: pointer;
+}
+.items p{
+    line-height: 1.6;
+}
+.Aero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+}
+.aero{
+    text-align: center;
+    margin: 20px;
+
+}
+.Diesel{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    row-gap: 20px;
+}
+.diesel{
+    text-align: center;
+    margin: 20px;
+}
+.Railway{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+}
+.railway{
+    text-align: center;
+    margin: 20px;
+}
+.Fluid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+}
+.fluid{
+    text-align: center;
+    margin: 20px;
+}
+.Battle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+}
+.battle{
+    text-align: center;
+    margin: 20px;
+}
+.Tools{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+}
+.tools{
+    text-align: center;
+    margin: 20px;
+}
+.popup{
+    background-color: rgba(0, 0, 0, 0.9);
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.popup img{
+    opacity: 1;
+    width: 40%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-width: 4px;
+    border-style: solid;
+    border-color: red;
+    margin: 20px;
+}
+.popup p{
+    color: white;
+    font-weight: bolder;
+    font-size: xx-large;
+}    
+.popup h2{
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+.popup button{
+    width: 30px;
+    height: 30px;
+    border-radius: 1000%;
+    position: absolute;
+    right: 29.5%;
+    top: 18%;
+    font-weight: bolder;
+    font-size: larger;
+    padding: 1px;
+    outline: none;
+    border: none;
+    background-color: brown;
+}
+.facilityHead h1{
+    margin: 15px;
+}
+.facilityHead h3{
+    margin: 15px;
+    background-color: brown;
+    border-radius: 5px;
+    display: inline-block;
+    padding: 5px;
+}
+.Conventional{
+    display: flex;
+    max-width: 93%;
+}
+.Conventional .items{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+}
+.Conventional .items p{
+    max-width: 400px;
+    word-wrap: break-word;
+}
+.Conventional .items img{
+    border-width: 3px;
+    border-style: solid;
+    border-color: red;
+    padding: 0;
+}
+hr{
+    background-color: red;
+    display: block;
+    height: 5px;
+    border: none;
+}
+.cnc{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.cnc .items{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.cnc .items p{
+    max-width: 250px;
+    word-wrap: break-word;
+    white-space: normal;
+    line-height: 2;
+}
+.cnc .items img{
+    border-width: 3px;
+    border-color: red;
+    border-style: solid;
+    padding: 0;
+}
+.quality{
+    display: flex;
+    justify-content: center;
+}
+.quality .items{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+.quality img{
+     border-width: 3px;
+    border-color: red;
+    border-style: solid;
+    padding: 0;
+}
+.infra{
+    display: flex;
+    justify-content:space-around ;
+    align-items: flex-start;
+}
+.infra .items{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+.infra img{
+     border-width: 3px;
+    border-color: red;
+    border-style: solid;
+    padding: 0;
+}
+.customers{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1000px;
+    padding: 20px;
+    margin: auto;
+}
+.customers img{
+    width: 300px;
+    height: auto;
+}
+.abtHead{
+    margin: 20px;
+}
+.abtHead h3{
+    font-weight: 500;
+    line-height: 1.8;
+}
+.abtHeading{
+    margin: 20px;
+    display: inline-block;
+    background-color: brown;
+    padding: 8px;
+    border-radius: 5px;
+}
+.promoters{
+    margin: 20px;
+    position: relative;
+    left: 55px;
+}
+.promoters ul{
+    line-height: 2;
+    font-weight: bold;
+    font-size: larger;
+}
+.conLeft{
+    margin: 30px;
+    position: relative;
+    left: 100px;
+    top: 30px;
+    width: fit-content;
+}
+.address{
+    margin: 15px;
+    word-wrap: break-word;
+    max-width: 150px;
+    line-height: 1.5;
+}
+.ph{
+    margin: 15px;
+}
+.con{
+    position: relative;
+}
+.con .msg{
+    position: absolute;
+    left: 50%;
+    margin: 50px;
+}
+.inp input{
+    padding: 10px;   
+    width: 300px;
+    z-index: 10;
+    box-sizing: border-box;
+    outline: none;
+}
+#name,#email,#phone{
+    border: none;
+    border-bottom: 5px solid black;
+    border-radius: 5px;
+    background: transparent;
+}
+#msg{
+    width: 300px;
+    height: 150px;
+    text-align: left;
+    vertical-align: top;
+    outline: none;
+    border-radius: 3px;
+    border: 3px solid black;
+    resize: none;
+}
+input::placeholder,textarea::placeholder{
+    font-weight: bold;
+    font-style: italic;
+    padding: 10px;
+}
+.inp button{
+    margin: 10px;
+    padding: 10px 30px;
+    width: 100px;
+    border-radius: 50px;
+    text-align: center;
+}
+#send{
+    display: inline-block;
+    font-weight: bold;
+    background:linear-gradient(to right,transparent,yellowgreen);
+    cursor: pointer;;
+    transition: background-color 2s ease-in-out, transform 1s ease-in-out,border-color 1s ease-in-out;
+    outline: hidden;
+}
+#send:hover{
+    transform: translateY(-2px);
+    background-color: lightgreen;
+    border-color: lightgreen;
+}
+#resMsg{
+    display: inline-flex;
+    position: absolute;
+    left: 72%;
+    top: 44%;
+    padding: 10px;
+    border-radius: 5px;
+    animation-name: contact;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out forwards;
+    display: none;
+}
+@keyframes contact{
+    from{
+        opacity: 0;
+        transform: translateX(-100px);
+    }to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+#cancel{
+    display: inline-block;
+    font-weight: bold;
+    background: linear-gradient(to left,transparent,rgb(233, 64, 64));
+    transition: transform 1s ease-in-out,background-color 2s ease-in-out;
+    cursor: pointer;
+    outline: hidden;
+}
+#cancel:hover{
+    transform: translateY(-2px);
+    background-color: red;
+    border-color: red;
+}
+.bottomm{
+      display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: red;
+    padding: 10px;
+    margin-top: 60px;
+}
